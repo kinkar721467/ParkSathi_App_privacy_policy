@@ -60,6 +60,10 @@ li{margin:.3rem 0}
 table{border-collapse:collapse;width:100%;min-width:640px;font-size:.95rem}
 th,td{border:1px solid var(--line);padding:.6rem .7rem;text-align:left;vertical-align:top}
 th{background:var(--brand-soft)}
+.btn{display:inline-block;margin:.5rem 0 1rem;padding:.8rem 1.4rem;background:#b3261e;color:#fff;font-weight:700;text-decoration:none;border-radius:999px;box-shadow:0 2px 6px rgba(0,0,0,.2)}
+.btn:hover{background:#8c1d18}
+.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.btn.small{padding:.5rem 1rem;font-size:.95rem;margin:.9rem 0 0}
 td.yes{color:var(--ok);font-weight:600}
 
 .note{background:var(--ok-soft);border-radius:10px;padding:.8rem 1rem;margin:1rem 0}
@@ -78,6 +82,7 @@ footer{text-align:center;color:var(--muted);font-size:.9rem;padding:0 1rem 3rem}
     <h1>ParkSathi Privacy Policy</h1>
     <p>ParkSathi helps you find campus parking, remember where you parked, contact a vehicle owner without sharing a phone number, and choose a quicker exit gate. This page explains what data the app uses, why, and the choices you have.</p>
     <div class="meta">App: ParkSathi &ndash; Campus Smart Parking &amp; Exit Assistant (<code>com.parksathi.app</code>) &nbsp;|&nbsp; Effective date: 4 December 2026 &nbsp;|&nbsp; Last updated: 4 December 2026</div>
+    <a class="btn small" href="#delete">Delete my account</a>
   </div>
 </header>
 
@@ -91,7 +96,7 @@ footer{text-align:center;color:var(--muted);font-size:.9rem;padding:0 1rem 3rem}
   <a href="#sharing">Sharing and providers</a>
   <a href="#security">Security</a>
   <a href="#retention">Retention</a>
-  <a href="#delete">Delete your data</a>
+  <a href="#delete">Delete your account</a>
   <a href="#rights">Your rights</a>
   <a href="#children">Children</a>
   <a href="#changes">Changes</a>
@@ -106,7 +111,7 @@ footer{text-align:center;color:var(--muted);font-size:.9rem;padding:0 1rem 3rem}
     <li>Your parking-spot photos stay on your phone and are never uploaded.</li>
     <li>QR codes carry a random token, not your phone number or email address.</li>
     <li>We do not sell your data and we do not show ads.</li>
-    <li>You can delete your account and data inside the app at any time.</li>
+    <li>You can delete your account and data inside the app, or by using our <a href="https://forms.gle/YwFPV1pvW8cSJxAbA" target="_blank" rel="noopener">account deletion request form</a>.</li>
   </ul>
 </section>
 
@@ -194,12 +199,15 @@ footer{text-align:center;color:var(--muted);font-size:.9rem;padding:0 1rem 3rem}
 
 <section id="delete">
   <h2>Delete your account and data</h2>
-  <p>You can delete your data in either way:</p>
+  <p>You can delete your account and data in any of the ways below. If you cannot open the app, use the button.</p>
+  <p><a class="btn" href="https://forms.gle/YwFPV1pvW8cSJxAbA" target="_blank" rel="noopener">Delete account &ndash; submit request</a></p>
+  <h3>Online request form</h3>
+  <p>Tap the button above and fill in the form with the email address registered in the app and your vehicle number. We verify the request and delete your account and associated data within 30 days. Direct link: <a href="https://forms.gle/YwFPV1pvW8cSJxAbA" target="_blank" rel="noopener">https://forms.gle/YwFPV1pvW8cSJxAbA</a></p>
   <h3>In the app</h3>
   <p>Open <strong>Profile &rsaquo; Settings &rsaquo; Delete account</strong>. This permanently removes your profile, active and past parking records, QR messages and gate reports linked to your account from Cloud Firestore, clears the data cached on your device, and deletes your Firebase Authentication account. This cannot be undone.</p>
-  <h3>By email (also if you can no longer access the app)</h3>
-  <p>Send a request to <a href="mailto:kinkardinda806@gmail.com?subject=ParkSathi%20account%20deletion%20request">kinkardinda806@gmail.com</a> with the subject &ldquo;ParkSathi account deletion request&rdquo; from the email address registered in the app, plus your vehicle number. We will complete the request within 30 days. Anonymous occupancy aggregates contain no user identifiers, so they cannot be linked to you and are not removed.</p>
-  <div class="note">Uninstalling the app removes data stored on your phone but does not delete your cloud account. Use one of the options above to remove it.</div>
+  <h3>By email</h3>
+  <p>Send a request to <a href="mailto:kinkardinda806@gmail.com?subject=ParkSathi%20account%20deletion%20request">kinkardinda806@gmail.com</a> with the subject &ldquo;ParkSathi account deletion request&rdquo; from the email address registered in the app, plus your vehicle number. We will complete the request within 30 days, the same as with the form. Anonymous occupancy aggregates contain no user identifiers, so they cannot be linked to you and are not removed.</p>
+  <div class="note">Uninstalling the app removes data stored on your phone but does not delete your cloud account. Use one of the options above to remove it. The data deleted is the same whichever option you use.</div>
 </section>
 
 <section id="rights">
